@@ -23,25 +23,6 @@ Represents the static structure of ParkVision, including its main classes, attri
 
 Represents the lifecycle of a parking space and its status transitions between Unknown, Available, and Occupied based on AI detection results.
 
-Project Information
-
-Project Name: ParkVision
-
-Full Name: Smart Parking Availability and Guidance System
-
-University: Qassim University
-
-College: College of Computer
-
-Course: Software Engineering (CS383)
-
-Year: 2026
-
-Tools Used
-
-PlantUML – UML Diagram Design
-
-GitHub – Project Documentation and Version Control
 
 Important Note
 
